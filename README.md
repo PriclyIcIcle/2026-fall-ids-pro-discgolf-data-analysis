@@ -1,6 +1,7 @@
+<span style="color:#B3261E;"><strong>Answer:</strong></span>  
 # Disc Golf MPO: Putting and Tournament Performance
 
-# This is work in progress
+# *This is still a work in progress
 
 **Authors:** Lauri Andre Anier, Gregory Landrat
 
@@ -37,8 +38,8 @@ Goals:
 2. Find and download the dataset from `https://users.aalto.fi/~ave/casestudies/disc_putting/disc_putting.html#mpo-predicted-putting-probabilities`
 3. Put `x3_MPO_all_throws_raw.Rdata` in `data/raw/`.
 4. Clean the dataset.
-5. Run the analiyzing
+5. Run the analyzing
 
 ## Data split
 
-The data is split by time, one whole tournament at a time: Green Mountain and MVP Open for training, Tour Championship (played last) for testing. Features are built from rounds 1-2 and the outcome is measured in rounds 3-4, so putting results from the predicted rounds do not leak into the inputs.
+The data is split by time, one whole tournament at a time: Green Mountain and MVP Open for training, Tour Championship (played last) for testing. All model inputs are known before the putt: circle, previous lie, player, player and circle together, throw number, par and round. Putt distance, the putt result and the landing location of the putt are not used as inputs, because they reveal the outcome.
