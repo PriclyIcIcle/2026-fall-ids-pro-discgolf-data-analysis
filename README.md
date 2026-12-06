@@ -1,12 +1,10 @@
-# Disc Golf MPO: Putting and Tournament Performance
-
-# *This is still a work in progress
+# Disc Golf: Putting and Tournament Performance
 
 **Authors:** Lauri Andre Anier, Gregory Landrat
 
 ## Motivation and goal
 
-In disc golf, the strokes that decide a tournament often happen close to the basket. We want to know how much putting really matters. Our data holds every recorded throw of the MPO (open men's) division at three 2025 DGPT playoff events: Green Mountain Championship, MVP Open and Tour Championship (33 players, 23,195 throws).
+In disc golf, the strokes that decide a tournament often happen close to the basket. We want to know how much putting really matters. Our data holds every recorded throw of the MPO and FPO division at three 2025 DGPT playoff events: Green Mountain Championship, MVP Open and Tour Championship (33 players, 23,195 throws).
 
 Goals:
 1. Clean the throw data and derive new efficiency metrics.
@@ -15,9 +13,11 @@ Goals:
 
 ## What is in which file
 
-| File | Content |
+| File / Folder | Content |
 |---|---|
 | `Cleaner_Notebook.ipynb` | Contains the code that was used to clean up the data|
+| `Clustering.ipynb` | Contains the code that was used to cluster the players|
+| `poster_analysis` | Contains the poster making stuff |
 
 ## Data preparation in short
 
@@ -34,7 +34,11 @@ Goals:
 2. Download the dataset from https://users.aalto.fi/~ave/casestudies/disc_putting/disc_putting.html
 3. Put `x3_MPO_all_throws_raw.Rdata` in the folder
 4. Run `Cleaner_Notebook.ipynb`. It creates `data/processed/throws_clean.csv`.
+5. The throws_clean.csv needs to be moved to the main folder
+6. Run `Clustering.ipynb`.
 
 ## Data split
 
 The data is split by time, one whole tournament at a time: Green Mountain and MVP Open for training, Tour Championship (played last) for testing. All model inputs are known before the putt: circle, previous lie, player, player and circle together, throw number, par and round. Putt distance, the putt result and the landing location of the putt are not used as inputs, because they reveal the outcome.
+
+The additional analysis code (FPO modelling, validation against StatMando, figures) and the poster layout were produced with the help of an AI assistant (Claude). The data cleaning, the main putt model (HW10) and the clustering were done by the team.
