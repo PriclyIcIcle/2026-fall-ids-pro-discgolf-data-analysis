@@ -1,4 +1,3 @@
-<span style="color:#B3261E;"><strong>Answer:</strong></span>  
 # Disc Golf MPO: Putting and Tournament Performance
 
 # *This is still a work in progress
@@ -18,10 +17,7 @@ Goals:
 
 | File | Content |
 |---|---|
-| `blank` | |
-|  `blank` |  |
-|  `blank` | |
-|  `blank` | |
+| `Cleaner_Notebook.ipynb` | Contains the code that was used to clean up the data|
 
 ## Data preparation in short
 
@@ -34,11 +30,10 @@ Goals:
 
 ## How to repeat the analysis
 
-1. Install the requirements: `pip install pandas pyreadr`
-2. Find and download the dataset from `https://users.aalto.fi/~ave/casestudies/disc_putting/disc_putting.html#mpo-predicted-putting-probabilities`
-3. Put `x3_MPO_all_throws_raw.Rdata` in `data/raw/`.
-4. Clean the dataset.
-5. Run the analyzing
+1. Install the requirements: `pip install pandas pyreadr scikit-learn matplotlib`
+2. Download the dataset from https://users.aalto.fi/~ave/casestudies/disc_putting/disc_putting.html
+3. Put `x3_MPO_all_throws_raw.Rdata` in the folder
+4. Run `Cleaner_Notebook.ipynb`. It creates `data/processed/throws_clean.csv`.
 
 ## Data split
 
