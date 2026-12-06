@@ -28,6 +28,7 @@ Goals:
 - No rows were removed. Checks confirm that throw numbers run 1..n on every hole and that the score label always matches throws minus par.
 - Known limitation: `distance_ft` is missing for 1,109 putts, all of them missed putts. We did not fill these, so putts are analysed by circle (Circle 1 / Circle 2), not by distance.
 
+
 ## How to repeat the analysis
 
 1. Install the requirements: `pip install pandas pyreadr scikit-learn matplotlib`
@@ -36,6 +37,8 @@ Goals:
 4. Run `Cleaner_Notebook.ipynb`. It creates `data/processed/throws_clean.csv`.
 5. The throws_clean.csv needs to be moved to the main folder
 6. Run `Clustering.ipynb`.
+
+* Note: You may need to change the code `df = pd.read_csv("throws_clean.xls")` to  `df = pd.read_csv("throws_clean.csv")` depending how your computer desides to formate the file.
 
 ## Data split
 
